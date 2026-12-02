@@ -1,9 +1,11 @@
 name: Menüyü güncelle
 
+# ZAMANLAMA DURDURULDU: menu artik aylik-menu.json dosyasindan geliyor, kapali siteye gidip hata vermesin diye.
+# Tekrar acmak icin asagidaki 3 satirin basindaki "# " isaretlerini silin (schedule: ve iki cron satiri).
 on:
-  schedule:
-    - cron: '0 3 * * *'     # 03:00 UTC = her gün 06:00 (Türkiye saati)
-    - cron: '0 4 * * *'     # 04:00 UTC = her gün 07:00 (06:00 başarısız olursa yedek deneme)
+  # schedule:
+    # - cron: '0 3 * * *'     # 03:00 UTC = her gün 06:00 (Türkiye saati)
+    # - cron: '0 4 * * *'     # 04:00 UTC = her gün 07:00 (06:00 başarısız olursa yedek deneme)
   workflow_dispatch:         # elle de çalıştırılabilir
 
 permissions:
