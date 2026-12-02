@@ -1,0 +1,33 @@
+{
+  "not": "Her satir bir gun: \"YYYY-AA-GG\": [\"Yemek 1\", \"Yemek 2\", ...]. Son satir haric her satirin sonunda virgul olmali. Tarihi olmayan gunde sitede 'menu girilmemis' yazar.",
+  "baslik": "Referans Catering öğle yemek menüsü",
+  "gunler": {
+    "2026-12-01": ["Düğün Çorbası", "Taze Fasulye", "Pirinç Pilavı", "Browni"],
+    "2026-12-02": ["Ezogelin Çorbası", "Avcı Kebabı", "Erişte", "Mevsim Meyve"],
+    "2026-12-03": ["Tavuk Suyu Çorba", "Nohut", "Melek Pilavı", "Sıcak Süt Helvası"],
+    "2026-12-04": ["Mercimek Çorbası", "Terbiyeli Köfte", "Napoliten Sos. Makarna", "Yoğurt Tatlısı"],
+    "2026-12-05": ["Kazdağı Çorbası", "Kış Kızartması", "Pırasalı Karmaca Selanik Böreği", "Çikolata Rüyası"],
+    "2026-12-07": ["Mercimek Çorbası", "Kıy. Sebze Graten", "Mantı Makarna", "Tiramisu"],
+    "2026-12-08": ["Kr. Brokoli Çorbası", "Özel Adana Kebap/Pideli", "Bulgur Pilavı", "Gar. Dom. Biber", "Bardak Ayran"],
+    "2026-12-09": ["Muradiye Çorbası", "Kış Türlüsü", "Pirinç Pilavı", "Fırın Sütlaç"],
+    "2026-12-10": ["Ezogelin Çorbası", "Balık/Baharatlı Patates", "Soslu Penne Makarna", "İrmik Helvası"],
+    "2026-12-11": ["Düğün Çorbası", "Kuru Fasulye", "Melek Pilavı", "Kaymaklı Referans Rüyası"],
+    "2026-12-12": ["Tarhana Çorbası", "Piliç Sote", "Mardin Pilavı", "Mevsim Meyve"],
+    "2026-12-14": ["Ezogelin Çorbası", "İskender (Sos+Pide)", "Bulgur Pilavı", "Gar. Yoğurt", "Cola Pet", "Yedigün Pet"],
+    "2026-12-15": ["Düğün Çorbası", "Nohut", "Melek Pilavı", "Havuç Dilimli Baklava"],
+    "2026-12-16": ["Mercimek Çorbası", "Kadınbudu Köfte (Gar. Patates)", "Soslu İnce Uzun Makarna", "Mevsim Meyve"],
+    "2026-12-17": ["Dedekorkut Çorba", "Kıymalı Ispanak", "Gül Börek Patatesli", "Fıstıkpare"],
+    "2026-12-18": ["Közbiber Çorbası", "Ciğer Tava", "Mardin Pilavı", "Bardak Ayran"],
+    "2026-12-19": ["Kış Çorbası", "Patates Musakka", "Pirinç Pilavı", "Tahinli Kup"],
+    "2026-12-21": ["Antep Çorba", "Yaprak Sarma", "Sebzeli Avcı Böreği", "Haşhaşlı Revani"],
+    "2026-12-22": ["Paşa Çorba", "Kıymalı Cantık", "Çikolata Rüyası", "Bardak Ayran"],
+    "2026-12-23": ["Düğün Çorbası", "Kuru Fasulye", "Arp. Şeh. Pirinç Pilavı", "Sıcak Süt Helvası"],
+    "2026-12-24": ["Mercimek Çorbası", "Galetalı Tavuk", "Soslu Makarna", "Bisküvili Prenses Tatlısı"],
+    "2026-12-25": ["Muradiye Çorbası", "Soslu Sebze Tava", "Anadolu Pilavı", "Portakallı Şarlot"],
+    "2026-12-26": ["Közbiber Çorbası", "Fırın Köfte", "Bahçe Pilavı", "Mevsim Meyve"],
+    "2026-12-28": ["Mercimek Çorbası", "Piliç Topkapı", "Gül Börek Patatesli", "Kıbrıs Tatlısı"],
+    "2026-12-29": ["Tavuk Suyu Çorba", "Nohut", "Melek Pilavı", "Sıcak Süt Helvası"],
+    "2026-12-30": ["Tarhana Çorbası", "Beyti Kebabı", "Bulgur Pilavı", "Mevsim Meyve"],
+    "2026-12-31": ["Kış Çorbası", "Mengen Musakka", "Arp. Şeh. Pirinç Pilavı", "Tahinli Kup"]
+  }
+}
